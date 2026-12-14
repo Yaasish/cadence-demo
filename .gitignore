@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log
+node_modules/
+*.mp3
+*.m4a
+*.wav
+*.webm

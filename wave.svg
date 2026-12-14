@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 394 144" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#c2aaff" stop-opacity=".13"/>
+      <stop offset=".32" stop-color="#b599ff" stop-opacity=".53"/>
+      <stop offset=".77" stop-color="#c2adff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#cab8ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 64v16M6 64v16M12 65v14M18 67v10M24 66v12M30 65v14M36 67v10M42 59v26M48 56v32M54 54v36M60 56v32M66 51v42M72 53v38M78 64v16M84 60v24M90 61v22M96 59v26M102 57v30M108 44v56M114 32v80M120 48v48M126 18v108M132 22v100M138 29v86M144 38v68M150 34v76M156 38v68M162 57v30M168 45v54M174 50v44M180 57v30M186 61v22M192 60v24M198 57v30M204 62v20M210 45v54M216 43v58M222 46v52M228 49v46M234 48v48M240 52v40M246 65v14M252 63v18M258 67v10M264 68v8M270 67v10M276 64v16M282 60v24M288 65v14M294 60v24M300 64v16M306 67v10M312 67v10M318 64v16M324 62v20M330 67v10M336 67v10M342 70v4M348 70v4M354 70v4M360 70v4M366 70v4M372 70v4M378 70v4M384 70v4M390 70v4" stroke="url(#fade)" stroke-width="3.3" stroke-linecap="round"/>
+</svg>
